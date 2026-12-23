@@ -31,6 +31,8 @@ Kirilka lives in the menu bar. Keep typing the way you already do, and each word
 - **Quiet where it should be.** Off by default in Terminal and code editors. <kbd>⌃</kbd><kbd>⌥</kbd><kbd>T</kbd> turns it on and off anywhere.
 - **Your text stays with you.** Everything is worked out on your Mac. The app goes online only to check your key.
 
+<div align="center"><img src="images/menu.png" width="800" alt="The Kirilka menu and a chat where Latin letters turn into Russian"></div>
+
 ## Install
 
 1. Open **Kirilka.dmg** and drag Kirilka to **Applications**.
